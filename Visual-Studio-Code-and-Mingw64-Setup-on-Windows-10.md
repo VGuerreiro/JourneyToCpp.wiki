@@ -16,7 +16,7 @@
 
 10. Open VSCode
 11. CTRL+SHIFT+P
-12. Search and Run the command 'C/Cpp: Edit configurations' [Download Here](JourneyToCpp/mingw64_vscode_setup_files/)
+12. Search and Run the command 'C/Cpp: Edit configurations' [Download Here](JourneyToCpp/2_mingw64_vscode_setup_files/)
 13. Include '"C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\8.1.0\\include\\c++"' under the "includePath" command
 14. Include '"C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\bin\\gcc.exe"' under the "compilePath" command
 15. Save file
