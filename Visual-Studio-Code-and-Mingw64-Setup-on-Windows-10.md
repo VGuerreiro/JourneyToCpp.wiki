@@ -23,12 +23,12 @@
 
 16. CTRL+SHIFT+P
 17. Search and 'Run Tasks: Configure Task' select 'Create tasks.json file from templates' select 'Others' 
-18. Copy the contents of tasks.json (OneDrive) to this VSCode Workspace tasks file
+18. Copy the contents of tasks.json - [Download Here](https://github.com/VGuerreiro/JourneyToCpp/tree/master/2_mingw64_vscode_setup_files) - to this VSCode Workspace tasks file
 19. Open the Debug View
 20. Click the Configure Button
 21. Seletc 'C++ (GDB/LLDB)'
 22. Open the resulting launch.json file
-23. Copy the contents of launch.json (OndeDrive) to this VSCode Workspace launch file
+23. Copy the contents of launch.json - [Download Here](https://github.com/VGuerreiro/JourneyToCpp/tree/master/2_mingw64_vscode_setup_files) - to this VSCode Workspace launch file
 
 ***
 [[Home|Home]]
